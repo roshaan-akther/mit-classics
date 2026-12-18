@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIT Classics — Catalog</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; background: #E3CF9E; color: #1a140d;
+          margin: 0; padding: 20px 14px 48px; }
+  .wrap { max-width: 1020px; margin: 0 auto; }
+  h1 { text-align: center; font-size: 28px; margin: 10px 0 4px; }
+  .sub { text-align: center; font-style: italic; margin: 0 0 6px; }
+  .stats { text-align: center; margin: 8px 0 18px; font-size: 15px; }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 16px; }
+  .controls input, .controls select { font-size: 16px; padding: 8px 12px; border: 1px solid #8a7648;
+      border-radius: 8px; background: #f7efda; color: #1a140d; }
+  .controls input { min-width: 240px; }
+  table { width: 100%; border-collapse: collapse; background: rgba(255,252,240,.45); }
+  th, td { border-bottom: 1px solid rgba(90,70,35,.35); padding: 9px 10px; vertical-align: top; text-align: left; }
+  th { background: rgba(90,70,35,.18); }
+  td.author { white-space: nowrap; font-weight: bold; }
+  td.title { font-weight: bold; }
+  .btn { display: inline-block; margin-left: 8px; padding: 2px 10px; border: 1px solid #6d5a33;
+          border-radius: 12px; color: #1a140d; text-decoration: none; font-size: 13px; background: #f7efda; }
+  .btn.alt { background: #d9c48f; }
+  details { font-weight: normal; margin-top: 5px; font-size: 14px; }
+  details ul { margin: 4px 0 2px; padding-left: 20px; }
+  details a { color: #4a3a18; }
+  footer { text-align: center; margin-top: 22px; font-style: italic; }
+  @media (max-width: 640px) {
+    th:nth-child(1), td.author { display: none; }
+    body { padding: 12px 8px 40px; }
+    h1 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>MIT Classics — Catalog</h1>
+  <p class="sub">The Internet Classics Archive (MIT) · <a href="https://classics.mit.edu/">classics.mit.edu</a></p>
+  <p class="stats">58 works · 68 standard PDFs (3,180 pages) ·
+     68 mobile PDFs (8,722 pages) · aged-paper editions (#E3CF9E)</p>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search title or author...">
+    <select id="a"><option value="">All authors</option><option value="Antoninus">Marcus Aurelius (Antoninus)</option><option value="Aristotle">Aristotle</option><option value="Epictetus">Epictetus</option><option value="Lao">Lao Tzu</option><option value="Plato">Plato</option><option value="Tzu">Sun Tzu</option></select>
+  </div>
+  <table>
+    <thead><tr><th>Author</th><th>Book</th><th>Standard (A4)</th><th>Mobile (A5)</th></tr></thead>
+    <tbody>
+<tr data-author="Antoninus" data-search="marcus aurelius (antoninus) the meditations"><td class='author'>Marcus Aurelius (Antoninus)</td><td class='title'>The Meditations</td><td>74p <a class="btn" href="PDFs/Antoninus/The%20Meditations.pdf" download>Standard PDF</a></td><td>207p <a class="btn alt" href="mobile/Antoninus/The%20Meditations.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle categories"><td class='author'>Aristotle</td><td class='title'>Categories</td><td>26p <a class="btn" href="PDFs/Aristotle/Categories.pdf" download>Standard PDF</a></td><td>69p <a class="btn alt" href="mobile/Aristotle/Categories.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle metaphysics"><td class='author'>Aristotle</td><td class='title'>Metaphysics</td><td>176p <a class="btn" href="PDFs/Aristotle/Metaphysics.pdf" download>Standard PDF</a></td><td>502p <a class="btn alt" href="mobile/Aristotle/Metaphysics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle meteorology"><td class='author'>Aristotle</td><td class='title'>Meteorology</td><td>69p <a class="btn" href="PDFs/Aristotle/Meteorology.pdf" download>Standard PDF</a></td><td>194p <a class="btn alt" href="mobile/Aristotle/Meteorology.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle nicomachean ethics"><td class='author'>Aristotle</td><td class='title'>Nicomachean Ethics<details><summary>Separate books I–X</summary><ul><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20I%20%28Ross%29.pdf" download>Book I — 14p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20I%20%28Ross%29.pdf" download>mobile — 38p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20II%20%28Ross%29.pdf" download>Book II — 11p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20II%20%28Ross%29.pdf" download>mobile — 28p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20III%20%28Ross%29.pdf" download>Book III — 16p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20III%20%28Ross%29.pdf" download>mobile — 44p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20IV%20%28Ross%29.pdf" download>Book IV — 15p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20IV%20%28Ross%29.pdf" download>mobile — 40p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20V%20%28Ross%29.pdf" download>Book V — 16p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20V%20%28Ross%29.pdf" download>mobile — 43p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VI%20%28Ross%29.pdf" download>Book VI — 12p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VI%20-%20Intellectual%20Virtues%20%28Mobile%29.pdf" download>mobile — 32p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VII%20%28Ross%29.pdf" download>Book VII — 17p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VII%20%28Ross%29.pdf" download>mobile — 47p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VIII%20%28Ross%29.pdf" download>Book VIII — 15p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20VIII%20%28Ross%29.pdf" download>mobile — 41p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20IX%20%28Ross%29.pdf" download>Book IX — 14p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20IX%20%28Ross%29.pdf" download>mobile — 38p</a></li><li><a href="PDFs/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20X%20%28Ross%29.pdf" download>Book X — 15p</a> · <a href="mobile/Aristotle/Separate%20Books/Aristotle%20-%20Nicomachean%20Ethics%20Book%20X%20%28Ross%29.pdf" download>mobile — 42p</a></li></ul></details></td><td>134p <a class="btn" href="PDFs/Aristotle/Nicomachean%20Ethics.pdf" download>Standard PDF</a></td><td>381p <a class="btn alt" href="mobile/Aristotle/Nicomachean%20Ethics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on dreams"><td class='author'>Aristotle</td><td class='title'>On Dreams</td><td>8p <a class="btn" href="PDFs/Aristotle/On%20Dreams.pdf" download>Standard PDF</a></td><td>20p <a class="btn alt" href="mobile/Aristotle/On%20Dreams.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on generation and corruption"><td class='author'>Aristotle</td><td class='title'>On Generation and Corruption</td><td>45p <a class="btn" href="PDFs/Aristotle/On%20Generation%20and%20Corruption.pdf" download>Standard PDF</a></td><td>128p <a class="btn alt" href="mobile/Aristotle/On%20Generation%20and%20Corruption.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on interpretation"><td class='author'>Aristotle</td><td class='title'>On Interpretation</td><td>19p <a class="btn" href="PDFs/Aristotle/On%20Interpretation.pdf" download>Standard PDF</a></td><td>49p <a class="btn alt" href="mobile/Aristotle/On%20Interpretation.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on longevity and shortness of life"><td class='author'>Aristotle</td><td class='title'>On Longevity and Shortness of Life</td><td>6p <a class="btn" href="PDFs/Aristotle/On%20Longevity%20and%20Shortness%20of%20Life.pdf" download>Standard PDF</a></td><td>14p <a class="btn alt" href="mobile/Aristotle/On%20Longevity%20and%20Shortness%20of%20Life.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on memory and reminiscence"><td class='author'>Aristotle</td><td class='title'>On Memory and Reminiscence</td><td>9p <a class="btn" href="PDFs/Aristotle/On%20Memory%20and%20Reminiscence.pdf" download>Standard PDF</a></td><td>24p <a class="btn alt" href="mobile/Aristotle/On%20Memory%20and%20Reminiscence.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on prophesying by dreams"><td class='author'>Aristotle</td><td class='title'>On Prophesying by Dreams</td><td>5p <a class="btn" href="PDFs/Aristotle/On%20Prophesying%20by%20Dreams.pdf" download>Standard PDF</a></td><td>11p <a class="btn alt" href="mobile/Aristotle/On%20Prophesying%20by%20Dreams.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on sense and the sensible"><td class='author'>Aristotle</td><td class='title'>On Sense and the Sensible</td><td>24p <a class="btn" href="PDFs/Aristotle/On%20Sense%20and%20the%20Sensible.pdf" download>Standard PDF</a></td><td>64p <a class="btn alt" href="mobile/Aristotle/On%20Sense%20and%20the%20Sensible.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on sleep and sleeplessness"><td class='author'>Aristotle</td><td class='title'>On Sleep and Sleeplessness</td><td>9p <a class="btn" href="PDFs/Aristotle/On%20Sleep%20and%20Sleeplessness.pdf" download>Standard PDF</a></td><td>23p <a class="btn alt" href="mobile/Aristotle/On%20Sleep%20and%20Sleeplessness.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on sophistical refutations"><td class='author'>Aristotle</td><td class='title'>On Sophistical Refutations</td><td>38p <a class="btn" href="PDFs/Aristotle/On%20Sophistical%20Refutations.pdf" download>Standard PDF</a></td><td>106p <a class="btn alt" href="mobile/Aristotle/On%20Sophistical%20Refutations.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on youth and old age, on life and death, on breathing"><td class='author'>Aristotle</td><td class='title'>On Youth and Old Age, On Life and Death, On Breathing</td><td>20p <a class="btn" href="PDFs/Aristotle/On%20Youth%20and%20Old%20Age%2C%20On%20Life%20and%20Death%2C%20On%20Breathing.pdf" download>Standard PDF</a></td><td>52p <a class="btn alt" href="mobile/Aristotle/On%20Youth%20and%20Old%20Age%2C%20On%20Life%20and%20Death%2C%20On%20Breathing.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on the gait of animals"><td class='author'>Aristotle</td><td class='title'>On the Gait of Animals</td><td>14p <a class="btn" href="PDFs/Aristotle/On%20the%20Gait%20of%20Animals.pdf" download>Standard PDF</a></td><td>38p <a class="btn alt" href="mobile/Aristotle/On%20the%20Gait%20of%20Animals.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on the heavens"><td class='author'>Aristotle</td><td class='title'>On the Heavens</td><td>63p <a class="btn" href="PDFs/Aristotle/On%20the%20Heavens.pdf" download>Standard PDF</a></td><td>181p <a class="btn alt" href="mobile/Aristotle/On%20the%20Heavens.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on the motion of animals"><td class='author'>Aristotle</td><td class='title'>On the Motion of Animals</td><td>11p <a class="btn" href="PDFs/Aristotle/On%20the%20Motion%20of%20Animals.pdf" download>Standard PDF</a></td><td>27p <a class="btn alt" href="mobile/Aristotle/On%20the%20Motion%20of%20Animals.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on the parts of animals"><td class='author'>Aristotle</td><td class='title'>On the Parts of Animals</td><td>94p <a class="btn" href="PDFs/Aristotle/On%20the%20Parts%20of%20Animals.pdf" download>Standard PDF</a></td><td>271p <a class="btn alt" href="mobile/Aristotle/On%20the%20Parts%20of%20Animals.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle on the soul"><td class='author'>Aristotle</td><td class='title'>On the Soul</td><td>53p <a class="btn" href="PDFs/Aristotle/On%20the%20Soul.pdf" download>Standard PDF</a></td><td>149p <a class="btn alt" href="mobile/Aristotle/On%20the%20Soul.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle physics"><td class='author'>Aristotle</td><td class='title'>Physics</td><td>135p <a class="btn" href="PDFs/Aristotle/Physics.pdf" download>Standard PDF</a></td><td>384p <a class="btn alt" href="mobile/Aristotle/Physics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle poetics"><td class='author'>Aristotle</td><td class='title'>Poetics</td><td>27p <a class="btn" href="PDFs/Aristotle/Poetics.pdf" download>Standard PDF</a></td><td>72p <a class="btn alt" href="mobile/Aristotle/Poetics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle politics"><td class='author'>Aristotle</td><td class='title'>Politics</td><td>30p <a class="btn" href="PDFs/Aristotle/Politics.pdf" download>Standard PDF</a></td><td>84p <a class="btn alt" href="mobile/Aristotle/Politics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle posterior analytics"><td class='author'>Aristotle</td><td class='title'>Posterior Analytics</td><td>57p <a class="btn" href="PDFs/Aristotle/Posterior%20Analytics.pdf" download>Standard PDF</a></td><td>160p <a class="btn alt" href="mobile/Aristotle/Posterior%20Analytics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle prior analytics"><td class='author'>Aristotle</td><td class='title'>Prior Analytics</td><td>76p <a class="btn" href="PDFs/Aristotle/Prior%20Analytics.pdf" download>Standard PDF</a></td><td>214p <a class="btn alt" href="mobile/Aristotle/Prior%20Analytics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle rhetoric"><td class='author'>Aristotle</td><td class='title'>Rhetoric</td><td>114p <a class="btn" href="PDFs/Aristotle/Rhetoric.pdf" download>Standard PDF</a></td><td>320p <a class="btn alt" href="mobile/Aristotle/Rhetoric.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle the athenian constitution"><td class='author'>Aristotle</td><td class='title'>The Athenian Constitution</td><td>43p <a class="btn" href="PDFs/Aristotle/The%20Athenian%20Constitution.pdf" download>Standard PDF</a></td><td>120p <a class="btn alt" href="mobile/Aristotle/The%20Athenian%20Constitution.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle the history of animals"><td class='author'>Aristotle</td><td class='title'>The History of Animals</td><td>213p <a class="btn" href="PDFs/Aristotle/The%20History%20of%20Animals.pdf" download>Standard PDF</a></td><td>598p <a class="btn alt" href="mobile/Aristotle/The%20History%20of%20Animals.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Aristotle" data-search="aristotle topics"><td class='author'>Aristotle</td><td class='title'>Topics</td><td>111p <a class="btn" href="PDFs/Aristotle/Topics.pdf" download>Standard PDF</a></td><td>316p <a class="btn alt" href="mobile/Aristotle/Topics.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Epictetus" data-search="epictetus the discourses"><td class='author'>Epictetus</td><td class='title'>The Discourses</td><td>163p <a class="btn" href="PDFs/Epictetus/The%20Discourses.pdf" download>Standard PDF</a></td><td>484p <a class="btn alt" href="mobile/Epictetus/The%20Discourses.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Epictetus" data-search="epictetus the golden sayings"><td class='author'>Epictetus</td><td class='title'>The Golden Sayings</td><td>52p <a class="btn" href="PDFs/Epictetus/The%20Golden%20Sayings.pdf" download>Standard PDF</a></td><td>128p <a class="btn alt" href="mobile/Epictetus/The%20Golden%20Sayings.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Lao" data-search="lao tzu the tao-te ching"><td class='author'>Lao Tzu</td><td class='title'>The Tao-te Ching</td><td>26p <a class="btn" href="PDFs/Lao/The%20Tao-te%20Ching.pdf" download>Standard PDF</a></td><td>61p <a class="btn alt" href="mobile/Lao/The%20Tao-te%20Ching.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato apology"><td class='author'>Plato</td><td class='title'>Apology</td><td>18p <a class="btn" href="PDFs/Plato/Apology.pdf" download>Standard PDF</a></td><td>50p <a class="btn alt" href="mobile/Plato/Apology.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato charmides, or temperance"><td class='author'>Plato</td><td class='title'>Charmides, or Temperance</td><td>25p <a class="btn" href="PDFs/Plato/Charmides%2C%20or%20Temperance.pdf" download>Standard PDF</a></td><td>60p <a class="btn alt" href="mobile/Plato/Charmides%2C%20or%20Temperance.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato cratylus"><td class='author'>Plato</td><td class='title'>Cratylus</td><td>30p <a class="btn" href="PDFs/Plato/Cratylus.pdf" download>Standard PDF</a></td><td>72p <a class="btn alt" href="mobile/Plato/Cratylus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato critias"><td class='author'>Plato</td><td class='title'>Critias</td><td>12p <a class="btn" href="PDFs/Plato/Critias.pdf" download>Standard PDF</a></td><td>31p <a class="btn alt" href="mobile/Plato/Critias.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato crito"><td class='author'>Plato</td><td class='title'>Crito</td><td>11p <a class="btn" href="PDFs/Plato/Crito.pdf" download>Standard PDF</a></td><td>27p <a class="btn alt" href="mobile/Plato/Crito.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato euthydemus"><td class='author'>Plato</td><td class='title'>Euthydemus</td><td>32p <a class="btn" href="PDFs/Plato/Euthydemus.pdf" download>Standard PDF</a></td><td>78p <a class="btn alt" href="mobile/Plato/Euthydemus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato euthyphro"><td class='author'>Plato</td><td class='title'>Euthyphro</td><td>16p <a class="btn" href="PDFs/Plato/Euthyphro.pdf" download>Standard PDF</a></td><td>39p <a class="btn alt" href="mobile/Plato/Euthyphro.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato gorgias"><td class='author'>Plato</td><td class='title'>Gorgias</td><td>30p <a class="btn" href="PDFs/Plato/Gorgias.pdf" download>Standard PDF</a></td><td>72p <a class="btn alt" href="mobile/Plato/Gorgias.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato ion"><td class='author'>Plato</td><td class='title'>Ion</td><td>13p <a class="btn" href="PDFs/Plato/Ion.pdf" download>Standard PDF</a></td><td>30p <a class="btn alt" href="mobile/Plato/Ion.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato laches, or courage"><td class='author'>Plato</td><td class='title'>Laches, or Courage</td><td>21p <a class="btn" href="PDFs/Plato/Laches%2C%20or%20Courage.pdf" download>Standard PDF</a></td><td>54p <a class="btn alt" href="mobile/Plato/Laches%2C%20or%20Courage.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato laws"><td class='author'>Plato</td><td class='title'>Laws</td><td>219p <a class="btn" href="PDFs/Plato/Laws.pdf" download>Standard PDF</a></td><td>630p <a class="btn alt" href="mobile/Plato/Laws.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato lysis, or friendship"><td class='author'>Plato</td><td class='title'>Lysis, or Friendship</td><td>24p <a class="btn" href="PDFs/Plato/Lysis%2C%20or%20Friendship.pdf" download>Standard PDF</a></td><td>56p <a class="btn alt" href="mobile/Plato/Lysis%2C%20or%20Friendship.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato meno"><td class='author'>Plato</td><td class='title'>Meno</td><td>33p <a class="btn" href="PDFs/Plato/Meno.pdf" download>Standard PDF</a></td><td>78p <a class="btn alt" href="mobile/Plato/Meno.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato parmenides"><td class='author'>Plato</td><td class='title'>Parmenides</td><td>38p <a class="btn" href="PDFs/Plato/Parmenides.pdf" download>Standard PDF</a></td><td>87p <a class="btn alt" href="mobile/Plato/Parmenides.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato phaedo"><td class='author'>Plato</td><td class='title'>Phaedo</td><td>29p <a class="btn" href="PDFs/Plato/Phaedo.pdf" download>Standard PDF</a></td><td>73p <a class="btn alt" href="mobile/Plato/Phaedo.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato phaedrus"><td class='author'>Plato</td><td class='title'>Phaedrus</td><td>42p <a class="btn" href="PDFs/Plato/Phaedrus.pdf" download>Standard PDF</a></td><td>113p <a class="btn alt" href="mobile/Plato/Phaedrus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato philebus"><td class='author'>Plato</td><td class='title'>Philebus</td><td>31p <a class="btn" href="PDFs/Plato/Philebus.pdf" download>Standard PDF</a></td><td>74p <a class="btn alt" href="mobile/Plato/Philebus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato protagoras"><td class='author'>Plato</td><td class='title'>Protagoras</td><td>26p <a class="btn" href="PDFs/Plato/Protagoras.pdf" download>Standard PDF</a></td><td>68p <a class="btn alt" href="mobile/Plato/Protagoras.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato sophist"><td class='author'>Plato</td><td class='title'>Sophist</td><td>32p <a class="btn" href="PDFs/Plato/Sophist.pdf" download>Standard PDF</a></td><td>75p <a class="btn alt" href="mobile/Plato/Sophist.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato statesman"><td class='author'>Plato</td><td class='title'>Statesman</td><td>30p <a class="btn" href="PDFs/Plato/Statesman.pdf" download>Standard PDF</a></td><td>72p <a class="btn alt" href="mobile/Plato/Statesman.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato symposium"><td class='author'>Plato</td><td class='title'>Symposium</td><td>31p <a class="btn" href="PDFs/Plato/Symposium.pdf" download>Standard PDF</a></td><td>87p <a class="btn alt" href="mobile/Plato/Symposium.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato the republic"><td class='author'>Plato</td><td class='title'>The Republic</td><td>224p <a class="btn" href="PDFs/Plato/The%20Republic.pdf" download>Standard PDF</a></td><td>615p <a class="btn alt" href="mobile/Plato/The%20Republic.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato the seventh letter"><td class='author'>Plato</td><td class='title'>The Seventh Letter</td><td>21p <a class="btn" href="PDFs/Plato/The%20Seventh%20Letter.pdf" download>Standard PDF</a></td><td>60p <a class="btn alt" href="mobile/Plato/The%20Seventh%20Letter.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato theaetetus"><td class='author'>Plato</td><td class='title'>Theaetetus</td><td>28p <a class="btn" href="PDFs/Plato/Theaetetus.pdf" download>Standard PDF</a></td><td>70p <a class="btn alt" href="mobile/Plato/Theaetetus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Plato" data-search="plato timaeus"><td class='author'>Plato</td><td class='title'>Timaeus</td><td>49p <a class="btn" href="PDFs/Plato/Timaeus.pdf" download>Standard PDF</a></td><td>143p <a class="btn alt" href="mobile/Plato/Timaeus.pdf" download>Mobile PDF</a></td></tr>
+<tr data-author="Tzu" data-search="sun tzu the art of war"><td class='author'>Sun Tzu</td><td class='title'>The Art of War</td><td>26p <a class="btn" href="PDFs/Tzu/The%20Art%20of%20War.pdf" download>Standard PDF</a></td><td>64p <a class="btn alt" href="mobile/Tzu/The%20Art%20of%20War.pdf" download>Mobile PDF</a></td></tr>
+    </tbody>
+  </table>
+  <footer>— Roshaan Akther</footer>
+</div>
+<script>
+  const q = document.getElementById('q'), a = document.getElementById('a');
+  const rows = [...document.querySelectorAll('tbody tr')];
+  function apply() {
+    const needle = q.value.toLowerCase(), auth = a.value;
+    let visible = 0;
+    for (const r of rows) {
+      const ok = (!needle || r.dataset.search.includes(needle)) && (!auth || r.dataset.author === auth);
+      r.style.display = ok ? '' : 'none';
+      if (ok) visible++;
+    }
+    document.querySelector('.stats').dataset.count = visible;
+  }
+  q.addEventListener('input', apply);
+  a.addEventListener('change', apply);
+</script>
+</body>
+</html>
