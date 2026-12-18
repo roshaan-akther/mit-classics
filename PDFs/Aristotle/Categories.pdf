@@ -292,7 +292,7 @@ endobj
 endobj
 33 0 obj
 <<
-/Author (Aristotle) /CreationDate (D:20261217232611+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261217232611+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Aristotle) /CreationDate (D:20261218145122+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261218145122+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Categories by Aristotle) /Trapped /False
 >>
 endobj
@@ -305,10 +305,10 @@ endobj
 endobj
 35 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 464
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 406
 >>
 stream
-GasJN92EGZ&;9NJ'dI^4O]]8VT?"BTV+P\lnhHI\2'n(NOTZs/4c3rWMQ"&[1@*V3`b#J^E&u/\Qj2>!(b?8j_28rD"6LagAE:C2Da9?9)@\IgNGrPhff!-f?B_bM^aUVn]L*A&I%,tg2Oc7C9DE$La;qC\iOGL'Pp=*l8++JY/JLO2d;7@Pc*"$TMaC$o8Q3%QY'Z'l+cQYMN:;^DgUfU[LMX3$MF>`.7N,`M:tC->64WSFJsK3o,`qml%Ol^MR;-0r8/ROX+KU'%%QJ[!'8c-1!,XT=/_r9LXo1ikLJSFUB+goi`8X0ErB,:JB"XMAc7!`hrR_iSjnY\o0%'O@C3W%m%;W]JcF?4gN5A6+EneQF)`u:#<c)'+/LF3f;LLqIUW6po`o$fh4K;@^*Q@\uMUZ:eQLZ3jA/!R=qpdkgM!M(AG$>ZURs@2%pj"SX\"G8irm_(U01H2S"9~>endstream
+Gat&Ic"b*\'F!ECT&M;$k]Q;=o=%\u+LI'D/@1HuC5Pk^dR)j*3)*icV0%pG\T@>d9c*p5*1oY'bWVgr##"_C326o]"j]@m-Y/cUVa6X%BEciN['6KQaY=i<:6@A*_e)Tn3f?%,4%Vh6lWk.8-![MeA@q-;n(uBPR3f[17I!EJ,r56&UW'eR]2N!i#.]s&Zasu,;gSd80!t_)%0$f%\[9$rkG5:;)2XRm[+*#lUT!V$6MBsF7a&\i,%S8Y+iQl'j'();&mD1En=/=ZT(@%c&U!gJas_:&g.+E)glVOZbkb,5UX1H!0aQrLfA0_l2`$MS1*q>dHXmh&aT#gnJtsECINPdT[\5m>(5p)AC!*0dX=j5.B0\Y,?28mGo,ABL8laPBfR+)d\nUL`K]F*3I&<t~>endstream
 endobj
 36 0 obj
 <<
@@ -523,35 +523,35 @@ xref
 0000005978 00000 n 
 0000006265 00000 n 
 0000006504 00000 n 
-0000007059 00000 n 
-0000009086 00000 n 
-0000011253 00000 n 
-0000013526 00000 n 
-0000015919 00000 n 
-0000018442 00000 n 
-0000020755 00000 n 
-0000023149 00000 n 
-0000025822 00000 n 
-0000028261 00000 n 
-0000030708 00000 n 
-0000033282 00000 n 
-0000035731 00000 n 
-0000038235 00000 n 
-0000040837 00000 n 
-0000043350 00000 n 
-0000045822 00000 n 
-0000048171 00000 n 
-0000050615 00000 n 
-0000053058 00000 n 
-0000055579 00000 n 
-0000057980 00000 n 
-0000060342 00000 n 
-0000062510 00000 n 
-0000064894 00000 n 
+0000007001 00000 n 
+0000009028 00000 n 
+0000011195 00000 n 
+0000013468 00000 n 
+0000015861 00000 n 
+0000018384 00000 n 
+0000020697 00000 n 
+0000023091 00000 n 
+0000025764 00000 n 
+0000028203 00000 n 
+0000030650 00000 n 
+0000033224 00000 n 
+0000035673 00000 n 
+0000038177 00000 n 
+0000040779 00000 n 
+0000043292 00000 n 
+0000045764 00000 n 
+0000048113 00000 n 
+0000050557 00000 n 
+0000053000 00000 n 
+0000055521 00000 n 
+0000057922 00000 n 
+0000060284 00000 n 
+0000062452 00000 n 
+0000064836 00000 n 
 trailer
 <<
 /ID 
-[<888db2774dd30d471ab200d80094a5da><888db2774dd30d471ab200d80094a5da>]
+[<f99b4620560769b7cc1d2d8a347930fa><f99b4620560769b7cc1d2d8a347930fa>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 33 0 R
@@ -559,5 +559,5 @@ trailer
 /Size 61
 >>
 startxref
-65696
+65638
 %%EOF
